@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "75612414436",
+    "project_id": "applibros-da061",
+    "storage_bucket": "applibros-da061.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:75612414436:android:ab433500979729b869e7f1",
+        "android_client_info": {
+          "package_name": "com.ejemplo.applibros"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2mEmHV4QKDQFN0MrmVfVEnSepMlLXyyE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
